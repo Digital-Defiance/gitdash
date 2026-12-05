@@ -129,7 +129,7 @@
     "@tiptap/y-tiptap": "catalog:",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "dompurify": "^3.3.2",
+    "dompurify": "^3.5.0",
     "highlight.js": "catalog:",
     "lib0": "catalog:",
     "lowlight": "catalog:",
